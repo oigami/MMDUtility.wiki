@@ -7,15 +7,15 @@ MMD上で動く便利プラグインです。以下の機能があります。
 # <a name="view_split"> 画面分割機能 </a>
 メニューから「画面分割」にチェックを入れることで分割がされます。ただし、モデルを読み込むまで初期化がされないので、気をつけてください。
 
-<img src="images/viewsplit/set_view_split.png" width="445" height="299" alt="" />
+<img src="https://github.com/oigami/MMDUtility/wiki/images/viewsplit/set_view_split.png" width="445" height="299" alt="" />
 
 モデルを読み込むと、以下のようになります。
 
-<img src="images/viewsplit/load_model.png" width="976" height="617" alt="" />
+<img src="https://github.com/oigami/MMDUtility/wiki/images/viewsplit/load_model.png" width="976" height="617" alt="" />
 
 また、ボーン移動時などに正しく描画されないので、「地面影表示」と「セルフシャドウ表示」のチェックを外してください。
 
-<img src="images/viewsplit/off_shadow.png" width="441" height="633" alt="" />
+<img src="https://github.com/oigami/MMDUtility/wiki/images/viewsplit/off_shadow.png" width="441" height="633" alt="" />
 
 
 分割されたウィンドウは個別に移動拡大などもできます。
@@ -34,7 +34,7 @@ MMD上で動く便利プラグインです。以下の機能があります。
 * alt+ctrl+shift+左クリック移動  
     左クリックした領域のカメラの距離を変更します。
 
-<img src="images/viewsplit/edit_view.png" width="976" height="617" alt="" />
+<img src="https://github.com/oigami/MMDUtility/wiki/images/viewsplit/edit_view.png" width="976" height="617" alt="" />
 
 「画面分割ウィンドウ」にチェックを入れることで設定ウィンドウを表示できます。ここで、透明度、部分的な非表示化などが設定できます。
 * 全体チェックボックス  
@@ -55,7 +55,7 @@ MMD上で動く便利プラグインです。以下の機能があります。
 * ロード
     選択したファイルをロードし、分割ウィンドウに適用させます。
     
-<img src="images/viewsplit/open_view_split_window.png" width="697" height="217" alt="" />
+<img src="https://github.com/oigami/MMDUtility/wiki/images/viewsplit/open_view_split_window.png" width="697" height="217" alt="" />
 
 
 # <a name="ic_pallete"> 補間曲線パレット </a>
