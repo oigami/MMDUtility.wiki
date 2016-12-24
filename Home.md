@@ -17,7 +17,8 @@ MMD上で動く便利プラグインです。以下の機能があります。
 
 <img src="https://github.com/oigami/MMDUtility/wiki/images/viewsplit/off_shadow.png" width="441" height="633" alt="" />
 
-
+<br />
+<br />
 分割されたウィンドウは個別に移動拡大などもできます。
 * ctrl+左クリック移動  
     左クリックした領域のビューを移動
@@ -59,6 +60,32 @@ MMD上で動く便利プラグインです。以下の機能があります。
 
 
 # <a name="ic_pallete"> 補間曲線パレット </a>
+デフォルトでショートカットがオンになってるので、F1からF9までを押すことで、それぞれに対応した補間曲線が適用されます。
+
+メニューから「補間曲線パレット」にチェックを入れることでウィンドウが表示されます。
+
+* 1~9,0  
+    押すことで、対応した補間曲線が適用されます。
+
+* ショートカットチェックボックス  
+    チェックを入れるとF1からF9までが、ショートカットキーになります。
+
+* 設定  
+    補間曲線の設定ができます。
+
+<img src="https://github.com/oigami/MMDUtility/wiki/images/ic/open_view.png" width="441" height="197" alt="" />
+
+
 
 # <a name="auto_save"> 自動保存（バックアップ）機能 </a>
+デフォルトで5分ずつ最大50個pmmファイルがバックアップされます。
 
+<img src="https://github.com/oigami/MMDUtility/wiki/images/autosave/autosave.png" width="993" height="456" alt="" />
+
+設定は直接`plugin/MMDUtility/autosave/setting.txt`を編集してください。ダウンロード時は入っていませんが、MMDの初回起動時に自動生成されます。自分で作成しても構いません。
+
+1行目がバックアップする間隔（分）、2行目が保持する最大数です。
+setting.txtを更新した後はMMDの再起動が必要です。
+
+画像はデフォルト値の5分と50個の例です。
+<img src="https://github.com/oigami/MMDUtility/wiki/images/autosave/setting.png" width="995" height="401" alt="" />
