@@ -1,4 +1,6 @@
-MMD上で動く便利プラグインです。ダウンロードは[bowlroll.net](https://bowlroll.net/file/121762)からしてください。
+﻿MMD上で動く便利プラグインです。
+
+* [インストール方法](./how_to_install.md)
 
 現在、以下の機能があります。
 
