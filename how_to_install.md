@@ -1,5 +1,7 @@
 ﻿インストールには[MMDPluginInstaller](https://bowlroll.net/file/126059)を使用します。
 
+**MMDPluginはその他のプラグインの動作に必ず必要なのでインストールするようにしてください。**
+
 ダウンロードしてMMDPluginInstallManager.exeを起動するとMMDのディレクトリを聞かれるので、MikuMikuDance.exeを選択してください。
 
 <img src="https://github.com/oigami/MMDUtility/wiki/images/how_to_install/choose_mmd.png" width="598" height="486" alt="" />
